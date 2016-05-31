@@ -6,5 +6,7 @@
 - [ ] Refine controls
 - [ ] High scores
 - [ ] Refine numbers
+- [ ] Package for download
 - [ ] Implement higher-scoring items
 - [ ] Implement other maps
+- [ ] Implement for Android/iOS
