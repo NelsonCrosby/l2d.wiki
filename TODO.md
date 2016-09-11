@@ -1,12 +1,12 @@
 ## L2D Snake
 
 - [x] Implement basic game
-- [ ] Refactor to be less messy
-- [ ] Restarting w/o closing
+- [x] Refactor to be less messy
+- [x] Restarting w/o closing
 - [ ] Refine controls
 - [ ] High scores
 - [ ] Refine numbers
-- [ ] Package for download
+- [x] Package for download
 - [ ] Implement higher-scoring items
 - [ ] Implement other maps
 - [ ] Implement for Android/iOS
